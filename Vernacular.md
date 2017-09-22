@@ -11,3 +11,5 @@ Saibaba Vinayakaya Namaha! Saraswati devi
 * BrowserWindow
 * parent window
 * child window
+* modal
+* frameless window
